@@ -9,7 +9,7 @@ RUN apt update -y && apt install -y libgdal-dev libproj-dev libmpfr-dev && apt c
 RUN pip install tensorflow tensorflow-cpu tf-keras
 
 # PrevMap requires Terra and raster, which fail to install inside R. So install with mamba instead:
-RUN conda install -y \
+RUN mamba install -y \
     cargo-llvm-cov \
     clarabel \
     keras \
