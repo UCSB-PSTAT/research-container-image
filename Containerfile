@@ -6,7 +6,7 @@ USER root
 
 RUN apt update -y && apt install -y libgdal-dev libproj-dev libmpfr-dev && apt clean
 
-RUN pip install tensorflow tensorflow-cpu tf-keras
+RUN pip install pandas tensorflow tensorflow-cpu tf-keras
 
 # PrevMap requires Terra and raster, which fail to install inside R. So install with mamba instead:
 RUN mamba install -y \
